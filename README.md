@@ -8,7 +8,6 @@ Currently focused on **React, TypeScript, Node.js, databases, AI-powered applica
 
 ---
 
-## What I'm Building
 
 ### OWKA
 
