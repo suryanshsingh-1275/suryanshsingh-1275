@@ -10,7 +10,7 @@ Currently focused on **React, TypeScript, Node.js, databases, backend architectu
 
 ## Projects
 
-### OWKA 
+### OWKA — One Who Knows All
 
 An AI-powered platform for **understanding and interacting with codebases**.
 
@@ -88,8 +88,3 @@ AI Engineering
 - I like learning about random things simply because I find them interesting.
 - I also really like **em dashes** — probably more than I should.
 - And of course, I love building things, breaking them, and figuring out why they broke.
-
----
-
-## GitHub Languages
-
