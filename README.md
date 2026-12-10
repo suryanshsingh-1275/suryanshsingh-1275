@@ -99,6 +99,8 @@ AI Engineering
 - I love **black-and-white films**.
 - I enjoy reading **literature** and discovering really good writing.
 - I'm fascinated by **symbolism and metaphors**.
+
+  
 - I like learning about random things simply because I find them interesting.
 - I also really like **em dashes** — probably more than I should.
 - And of course, I love building things, breaking them, and figuring out why they broke.
