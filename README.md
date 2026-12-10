@@ -10,44 +10,64 @@ Currently focused on **React, TypeScript, Node.js, databases, backend architectu
 
 ## Projects
 
-### OWKA — One Who Knows All
+### OWKA 
 
-An AI-powered platform for **understanding and interacting with codebases**.
+An AI-powered developer platform designed to **help developers understand, explore, and interact with codebases using natural language.**
 
-Connect a GitHub repository → analyze the codebase → understand its structure → ask questions about the code.
+Connect a GitHub repository, let OWKA analyze its structure, and ask questions about the code without manually navigating through hundreds of files.
 
-**React · TypeScript · Node.js · Express · PostgreSQL · Prisma · Qdrant · Ollama**
+**How it works:**
 
-### PULSE
+- **Repository Integration:** Connect GitHub repositories and retrieve their source code.
+- **Codebase Analysis:** Filter unnecessary files, analyze project structure, identify dependencies, and process relevant source files.
+- **Code Chunking:** Divide source code into meaningful chunks while preserving file paths and line-level metadata.
+- **Vector Embeddings:** Generate semantic representations of code using local embedding models.
+- **Semantic Search:** Store embeddings in Qdrant and retrieve relevant code snippets based on similarity.
+- **AI-Powered Q&A:** Use Retrieval-Augmented Generation (RAG) to provide context-aware answers grounded in the repository's actual code.
 
-A full-stack **application observability and monitoring platform**.
+The idea behind OWKA is simple: make unfamiliar codebases easier to understand and navigate.
 
-Monitor application health, track performance, collect telemetry, and gain insights into application behavior through a centralized monitoring dashboard.
+**Tech Stack:** React · TypeScript · Node.js · Express · PostgreSQL · Prisma · Qdrant · Ollama
 
-**React · TypeScript · Node.js · Express · MongoDB · Redis**
+---
+
+### PULSE 
+
+A full-stack **application observability and monitoring platform** designed to help developers understand application behavior, track performance, and monitor system health through a centralized dashboard.
+
+PULSE focuses on collecting and organizing telemetry data to make application monitoring more accessible.
+
+**Key Engineering Areas:**
+
+- **Telemetry Collection:** Collect application-level telemetry and monitoring information.
+- **Backend Architecture:** Build structured REST APIs for handling application operations and incoming data.
+- **Data Management:** Use MongoDB to persist application and monitoring information.
+- **Caching:** Integrate Redis for efficient data handling and performance.
+- **Monitoring Dashboard:** Present application health and telemetry through an interactive frontend.
+- **Data Retention:** Configure telemetry retention policies to manage stored monitoring data.
+- **Deployment:** Configure frontend and backend deployment with environment-based configuration.
+
+The goal is to build a centralized platform that simplifies application monitoring and helps developers gain better visibility into their systems.
+
+**Tech Stack:** React · TypeScript · Node.js · Express · MongoDB · Redis
 
 ---
 
 ## Tech Stack
 
 ### Frontend
-
 `React` `TypeScript` `JavaScript` `HTML` `CSS` `Tailwind CSS`
 
 ### Backend
-
 `Node.js` `Express.js` `REST APIs` `Socket.IO`
 
 ### Databases
-
 `PostgreSQL` `MongoDB` `SQL` `Redis` `Qdrant`
 
 ### AI Engineering
-
 `Python` `NumPy` `Pandas` `Scikit-learn` `RAG` `Embeddings` `LLMs` `Ollama`
 
 ### Tools
-
 `Git` `GitHub` `Postman` `Docker` `VS Code`
 
 ---
@@ -69,12 +89,6 @@ AI Engineering
  ├── LLM Applications
  └── AI Developer Tools
 ```
-
----
-
-## GitHub Stats
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=suryanshsingh-1275&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=suryanshsingh-1275\&show_icons=true\&hide_border=true\&theme=transparent)" />   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=suryanshsingh-1275&hide_border=true&theme=transparent](https://github-readme-streak-stats.herokuapp.com/?user=suryanshsingh-1275\&hide_border=true\&theme=transparent)" /> \</p>
 
 ---
 
